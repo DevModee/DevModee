@@ -22,6 +22,7 @@
 
 I'm **Matías**, a developer from **Argentina** focused on shipping production software across full-stack web & Android marketplaces, MCP servers on npm, lightweight Linux tooling, and native Windows desktop software in C# and Rust.
 
+- **Author of [MissedCase](https://github.com/DevModee/missedcase)**, an open source CLI for checking whether AI-generated tests catch the bugs they were written for.
 - **Creator of [PelleMarket](https://pellemarket.com):** local marketplace live on web (`v2.2`) and **[Google Play](https://play.google.com/store/apps/details?id=dev.pellemarket.app)**, presented to the Pellegrini Chamber of Commerce.
 - **Author of [mercadopago-mcp](https://github.com/DevModee/mercadopago-mcp):** read-only-by-default MCP server for Mercado Pago published on **[npm](https://www.npmjs.com/package/mercadopago-mcp)**, rated **A** on **[Glama](https://glama.ai/mcp/servers/DevModee/mercadopago-mcp)**, and verified on **HOL Guard** (`mcp.mercadopago-mcp`).
 - **Founder of [Aeros](https://aerosdev.com):** home to **[Covalos](https://www.covalos.com)** (`v0.8.8` public beta, native Rust IDE for Windows, macOS & Linux), **[Atom](https://aerosdev.com/atom)** (`v2.14.0` public beta), **[Aeros-Panel](https://github.com/DevModee/Aeros-Panel)** (`~27.1 MB` idle RAM on Debian 13), and production Minecraft / Hytale plugins.
@@ -31,6 +32,18 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 ## Featured Work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>MissedCase <code>npm · v1.0.0</code></h3>
+      <p>Would your regression test have caught the original bug? MissedCase runs the same test on the Git revisions before and after a fix. It also introduces small changes in temporary copies of your JavaScript or TypeScript code and reports which ones your tests miss. Runs locally without an API key.</p>
+      <p><code>TypeScript</code> <code>Node.js</code> <code>Vitest</code> <code>fast-check</code></p>
+      <p>
+        <a href="https://github.com/DevModee/missedcase"><b>Repository ↗</b></a> ·
+        <a href="https://www.npmjs.com/package/missedcase"><b>npm ↗</b></a> ·
+        <a href="https://github.com/DevModee/missedcase#try-the-demo"><b>Try the demo ↗</b></a>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>PelleMarket <code>Live · v2.2</code></h3>
