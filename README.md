@@ -23,7 +23,7 @@
 I'm **Matías**, a developer from **Argentina** focused on shipping production software across full-stack web & Android marketplaces, MCP servers on npm, lightweight Linux tooling, and native Windows desktop software in C# and Rust.
 
 - **Author of [MissedCase](https://github.com/DevModee/missedcase)**, an open source CLI for checking whether AI-generated tests catch the bugs they were written for.
-- **Creator of [PelleMarket](https://pellemarket.com):** local marketplace live on web (`v2.2`) and **[Google Play](https://play.google.com/store/apps/details?id=dev.pellemarket.app)**, presented to the Pellegrini Chamber of Commerce.
+- **Creator of [PelleMarket](https://pellemarket.com):** local marketplace live on web (`v2.3`) and **[Google Play](https://play.google.com/store/apps/details?id=dev.pellemarket.app)**, presented to the Pellegrini Chamber of Commerce.
 - **Author of [mercadopago-mcp](https://github.com/DevModee/mercadopago-mcp):** read-only-by-default MCP server for Mercado Pago published on **[npm](https://www.npmjs.com/package/mercadopago-mcp)**, rated **A** on **[Glama](https://glama.ai/mcp/servers/DevModee/mercadopago-mcp)**, and verified on **HOL Guard** (`mcp.mercadopago-mcp`).
 - **Founder of [Aeros](https://aerosdev.com):** home to **[Covalos](https://www.covalos.com)** (`v0.8.8` public beta, native Rust IDE for Windows, macOS & Linux), **[Atom](https://aerosdev.com/atom)** (`v2.14.0` public beta), **[Aeros-Panel](https://github.com/DevModee/Aeros-Panel)** (`~27.1 MB` idle RAM on Debian 13), and production Minecraft / Hytale plugins.
 
@@ -46,7 +46,7 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>PelleMarket <code>Live · v2.2</code></h3>
+      <h3>PelleMarket <code>Live · v2.3</code></h3>
       <p>Local marketplace platform for Pellegrini across web, Android (Google Play), and admin panel. Features local storefronts, Mercado Pago checkout, QR digital menus, built-in chat, FCM push notifications, and E2E Playwright tests.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Express</code> <code>Appwrite</code> <code>Capacitor</code></p>
       <p>
@@ -111,6 +111,20 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
     </td>
   </tr>
 </table>
+
+<br/>
+
+## Open Source Contributions
+
+**Merged Upstream PRs**
+
+- **[PaperMC/Velocity#1926](https://github.com/PaperMC/Velocity/pull/1926)**: Preserve exact locales in `ClosestLocaleMatcher`.
+- **[VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord/pulls?q=is%3Apr+author%3ADevModee+is%3Amerged)**: 6 merged PRs ([#82](https://github.com/VRonGitHub/RustCord/pull/82), [#81](https://github.com/VRonGitHub/RustCord/pull/81), [#80](https://github.com/VRonGitHub/RustCord/pull/80), [#30](https://github.com/VRonGitHub/RustCord/pull/30), [#29](https://github.com/VRonGitHub/RustCord/pull/29), [#28](https://github.com/VRonGitHub/RustCord/pull/28)) covering global mute/deafen keybinds, independent notification volume, server folder controls, Rencord plugins, macOS `Cmd` shortcuts, and group DM confirmation.
+- **[hashgraph-online/hol-guard#8243](https://github.com/hashgraph-online/hol-guard/pull/8243)**: Add `mercadopago-mcp` MCP server contribution descriptor.
+
+**Active Upstream PRs**
+
+[vitejs/vite#24533](https://github.com/vitejs/vite/pull/24533) · [sqlfluff/sqlfluff#9587](https://github.com/sqlfluff/sqlfluff/pull/9587) · [PaperMC/Folia#552](https://github.com/PaperMC/Folia/pull/552) · [vercel/ai#25533](https://github.com/vercel/ai/pull/25533) · [fatihuzuntas/rattle-anything #36](https://github.com/fatihuzuntas/rattle-anything/pull/36) / [#37](https://github.com/fatihuzuntas/rattle-anything/pull/37) / [#38](https://github.com/fatihuzuntas/rattle-anything/pull/38)
 
 <br/>
 
