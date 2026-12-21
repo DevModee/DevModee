@@ -125,7 +125,7 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 
 **Active Upstream PRs**
 
-[clap-rs/clap #6622](https://github.com/clap-rs/clap/pull/6622) / [#6623](https://github.com/clap-rs/clap/pull/6623) · [unjs/ufo#452](https://github.com/unjs/ufo/pull/452) · [unjs/unbuild#587](https://github.com/unjs/unbuild/pull/587) · [sqlfluff/sqlfluff#9587](https://github.com/sqlfluff/sqlfluff/pull/9587) · [PaperMC/Folia#552](https://github.com/PaperMC/Folia/pull/552) · [vercel/ai#25533](https://github.com/vercel/ai/pull/25533) · [fatihuzuntas/rattle-anything #36](https://github.com/fatihuzuntas/rattle-anything/pull/36) / [#37](https://github.com/fatihuzuntas/rattle-anything/pull/37) / [#38](https://github.com/fatihuzuntas/rattle-anything/pull/38)
+[unjs/ufo#452](https://github.com/unjs/ufo/pull/452) · [unjs/unbuild#587](https://github.com/unjs/unbuild/pull/587) · [sqlfluff/sqlfluff#9587](https://github.com/sqlfluff/sqlfluff/pull/9587) · [PaperMC/Folia#552](https://github.com/PaperMC/Folia/pull/552) · [vercel/ai#25533](https://github.com/vercel/ai/pull/25533) · [fatihuzuntas/rattle-anything #36](https://github.com/fatihuzuntas/rattle-anything/pull/36) / [#37](https://github.com/fatihuzuntas/rattle-anything/pull/37) / [#38](https://github.com/fatihuzuntas/rattle-anything/pull/38)
 
 <br/>
 
@@ -139,7 +139,7 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 
 ## Open-Source & Side Projects
 
-- 🛡️ **[rattle-specguard](https://github.com/DevModee/rattle-specguard)** `v0.2.0` Static, git-diff, and mutation contract auditor for Rattle and AnTT (`.rt`, `.antt`, `BUILD.bazel`) with SARIF 2.1.0 output and a composite GitHub Action.
+- 🛡️ **[rattle-specguard](https://github.com/DevModee/rattle-specguard)** `v0.3.0` Static, git-diff, and mutation contract auditor for Rattle and AnTT (`.rt`, `.antt`, `BUILD.bazel`) with SARIF 2.1.0 output and a composite GitHub Action.
 - 🎨 **[egui-dither-bg](https://github.com/DevModee/egui-dither-bg)** Two-pass GPU GLSL Bayer 8x8 ordered-dither interactive background for `egui` / `eframe` (extracted from **Covalos**).
 - ⚡ **[presentmon-frametimes](https://github.com/DevModee/presentmon-frametimes)** Zero-dependency .NET 10 library and CLI for capturing and analyzing Intel PresentMon frametimes, 1% / 0.1% lows, P99/P99.9, and stutters (extracted from **Atom**).
 - 🔌 **[Hytale-DiscordSync](https://github.com/DevModee/Hytale-DiscordSync)** Two-way real-time chat and status bridge connecting Hytale servers and Discord.
