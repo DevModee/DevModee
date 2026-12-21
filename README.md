@@ -118,13 +118,14 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 
 **Merged Upstream PRs**
 
+- **[vitejs/vite#24533](https://github.com/vitejs/vite/pull/24533)**: Support `es2026` build target for Lightning CSS.
 - **[PaperMC/Velocity#1926](https://github.com/PaperMC/Velocity/pull/1926)**: Preserve exact locales in `ClosestLocaleMatcher`.
 - **[VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord/pulls?q=is%3Apr+author%3ADevModee+is%3Amerged)**: 6 merged PRs ([#82](https://github.com/VRonGitHub/RustCord/pull/82), [#81](https://github.com/VRonGitHub/RustCord/pull/81), [#80](https://github.com/VRonGitHub/RustCord/pull/80), [#30](https://github.com/VRonGitHub/RustCord/pull/30), [#29](https://github.com/VRonGitHub/RustCord/pull/29), [#28](https://github.com/VRonGitHub/RustCord/pull/28)) covering global mute/deafen keybinds, independent notification volume, server folder controls, Rencord plugins, macOS `Cmd` shortcuts, and group DM confirmation.
 - **[hashgraph-online/hol-guard#8243](https://github.com/hashgraph-online/hol-guard/pull/8243)**: Add `mercadopago-mcp` MCP server contribution descriptor.
 
 **Active Upstream PRs**
 
-[vitejs/vite#24533](https://github.com/vitejs/vite/pull/24533) · [sqlfluff/sqlfluff#9587](https://github.com/sqlfluff/sqlfluff/pull/9587) · [PaperMC/Folia#552](https://github.com/PaperMC/Folia/pull/552) · [vercel/ai#25533](https://github.com/vercel/ai/pull/25533) · [fatihuzuntas/rattle-anything #36](https://github.com/fatihuzuntas/rattle-anything/pull/36) / [#37](https://github.com/fatihuzuntas/rattle-anything/pull/37) / [#38](https://github.com/fatihuzuntas/rattle-anything/pull/38)
+[sqlfluff/sqlfluff#9587](https://github.com/sqlfluff/sqlfluff/pull/9587) · [PaperMC/Folia#552](https://github.com/PaperMC/Folia/pull/552) · [vercel/ai#25533](https://github.com/vercel/ai/pull/25533) · [fatihuzuntas/rattle-anything #36](https://github.com/fatihuzuntas/rattle-anything/pull/36) / [#37](https://github.com/fatihuzuntas/rattle-anything/pull/37) / [#38](https://github.com/fatihuzuntas/rattle-anything/pull/38)
 
 <br/>
 
@@ -138,6 +139,7 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 
 ## Open-Source & Side Projects
 
+- 🛡️ **[rattle-specguard](https://github.com/DevModee/rattle-specguard)** `v0.1.0` Static, git-diff, and mutation contract auditor for Rattle and AnTT (`.rt`, `.antt`, `BUILD.bazel`) with SARIF 2.1.0 output and a composite GitHub Action.
 - 🎨 **[egui-dither-bg](https://github.com/DevModee/egui-dither-bg)** Two-pass GPU GLSL Bayer 8x8 ordered-dither interactive background for `egui` / `eframe` (extracted from **Covalos**).
 - ⚡ **[presentmon-frametimes](https://github.com/DevModee/presentmon-frametimes)** Zero-dependency .NET 10 library and CLI for capturing and analyzing Intel PresentMon frametimes, 1% / 0.1% lows, P99/P99.9, and stutters (extracted from **Atom**).
 - 🔌 **[Hytale-DiscordSync](https://github.com/DevModee/Hytale-DiscordSync)** Two-way real-time chat and status bridge connecting Hytale servers and Discord.
