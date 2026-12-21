@@ -25,7 +25,7 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 - **Author of [MissedCase](https://github.com/DevModee/missedcase)**, an open source CLI for checking whether AI-generated tests catch the bugs they were written for.
 - **Creator of [PelleMarket](https://pellemarket.com):** local marketplace live on web (`v2.3`) and **[Google Play](https://play.google.com/store/apps/details?id=dev.pellemarket.app)**, presented to the Pellegrini Chamber of Commerce.
 - **Author of [mercadopago-mcp](https://github.com/DevModee/mercadopago-mcp):** read-only-by-default MCP server for Mercado Pago published on **[npm](https://www.npmjs.com/package/mercadopago-mcp)**, rated **A** on **[Glama](https://glama.ai/mcp/servers/DevModee/mercadopago-mcp)**, and verified on **HOL Guard** (`mcp.mercadopago-mcp`).
-- **Founder of [Aeros](https://aerosdev.com):** home to **[Covalos](https://www.covalos.com)** (`v0.8.8` public beta, native Rust IDE for Windows, macOS & Linux), **[Atom](https://aerosdev.com/atom)** (`v2.14.0` public beta), **[Aeros-Panel](https://github.com/DevModee/Aeros-Panel)** (`~27.1 MB` idle RAM on Debian 13), and production Minecraft / Hytale plugins.
+- **Founder of [Aeros](https://aerosdev.com):** home to **[Covalos](https://www.covalos.com)** (`v0.8.15` public beta, native Rust IDE for Windows, macOS & Linux), **[Atom](https://aerosdev.com/atom)** (`v2.14.0` public beta), **[Aeros-Panel](https://github.com/DevModee/Aeros-Panel)** (`~27.1 MB` idle RAM on Debian 13), and production Minecraft / Hytale plugins.
 
 <br/>
 
@@ -79,7 +79,7 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>Covalos <code>Public Beta · v0.8.8</code></h3>
+      <h3>Covalos <code>Public Beta · v0.8.15</code></h3>
       <p>Single-binary native IDE built in Rust without Electron or Chromium for Windows, macOS, and Linux. Features Luma's integrated top-bar Notch for multi-agent orchestration (Claude Code, Codex, Gemini), Guided Learning mode, unified <code>Ctrl+P</code> search, real PTY terminal, LSP diagnostics, and GLSL dither shaders.</p>
       <p><code>Rust</code> <code>egui</code> <code>OpenGL</code> <code>LSP</code> <code>Multi-Agent</code></p>
       <p>
@@ -125,7 +125,7 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 
 **Active Upstream PRs**
 
-[unjs/ufo#452](https://github.com/unjs/ufo/pull/452) · [unjs/unbuild#587](https://github.com/unjs/unbuild/pull/587) · [sqlfluff/sqlfluff#9587](https://github.com/sqlfluff/sqlfluff/pull/9587) · [PaperMC/Folia#552](https://github.com/PaperMC/Folia/pull/552) · [vercel/ai#25533](https://github.com/vercel/ai/pull/25533) · [fatihuzuntas/rattle-anything #36](https://github.com/fatihuzuntas/rattle-anything/pull/36) / [#37](https://github.com/fatihuzuntas/rattle-anything/pull/37) / [#38](https://github.com/fatihuzuntas/rattle-anything/pull/38)
+[h3js/h3#1745](https://github.com/h3js/h3/pull/1745) · [unjs/ufo#452](https://github.com/unjs/ufo/pull/452) · [unjs/unbuild#587](https://github.com/unjs/unbuild/pull/587) · [sqlfluff/sqlfluff#9587](https://github.com/sqlfluff/sqlfluff/pull/9587) · [PaperMC/Folia#552](https://github.com/PaperMC/Folia/pull/552) · [vercel/ai#25533](https://github.com/vercel/ai/pull/25533) · [fatihuzuntas/rattle-anything #36](https://github.com/fatihuzuntas/rattle-anything/pull/36) / [#37](https://github.com/fatihuzuntas/rattle-anything/pull/37) / [#38](https://github.com/fatihuzuntas/rattle-anything/pull/38)
 
 <br/>
 
