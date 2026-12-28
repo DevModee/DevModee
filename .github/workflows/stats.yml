@@ -2,7 +2,7 @@ name: Update profile cards
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: profile-cards
@@ -26,7 +27,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/render_stats.py "$RUNNER_TEMP/cards"
 
-      # The images live alone on the stats branch, so daily updates do not grow main.
+      # GitHub turns off schedules after 60 days without repository activity. Enabling resets that clock.
+      - name: Keep the schedule enabled
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow enable stats.yml
+
+      # The images live alone on the stats branch, so hourly updates do not grow main.
       - name: Publish to the stats branch
         run: |
           cd "$RUNNER_TEMP/cards"
