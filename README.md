@@ -8,23 +8,41 @@
 
 </div>
 
+<h2 align="center">BloodVault: your Obsidian vault, in 2.9 MB</h2>
+
+<div align="center">
+
+<a href="https://github.com/DevModee/BloodVault">
+  <img src="./assets/bloodvault.webp" alt="BloodVault and Obsidian side by side: size on disk, opening 5,000 notes, text search and first index" width="100%" />
+</a>
+
+<p>A native Windows app for folders of Markdown notes, written in Blood. No Electron, no account.<br/>
+Follow backlinks, search down to a line and rename notes while keeping their links intact.</p>
+
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-2.9_MB-e5383b?style=for-the-badge)](https://github.com/DevModee/BloodVault/releases/latest)
+[![Source code](https://img.shields.io/badge/Source_code-BloodVault-272623?style=for-the-badge&logo=github&logoColor=f3f1ec)](https://github.com/DevModee/BloodVault)
+[![Stars](https://img.shields.io/github/stars/DevModee/BloodVault?style=for-the-badge&label=Stars&color=272623)](https://github.com/DevModee/BloodVault/stargazers)
+
+<sub>Figures for 0.1.0 against Obsidian 1.16.2 without plugins. <a href="https://github.com/DevModee/BloodVault#readme">Method and raw data</a>.</sub>
+
+</div>
+
+<br/>
+
 I'm **Matías**, a developer from Argentina. I built [PelleMarket](https://pellemarket.com) so people in Pellegrini can find local shops, browse their products and chat with sellers. I also build desktop apps and open-source tools at [Aeros](https://aerosdev.com).
 
 **Currently building · Mimitos**<br/>
 A web app for turning photos, mini-games and a personal letter into a gift you can send with one link.
 
-## Built with Blood
+## Also built with Blood
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DevModee/BloodVault">BloodVault</a> · Windows</h3>
-<a href="https://github.com/DevModee/BloodVault"><img width="100%" src="https://raw.githubusercontent.com/DevModee/BloodVault/main/docs/vault.png" alt="BloodVault with a local Markdown vault open" /></a>
-<p>Open a folder of Markdown notes, including an existing Obsidian vault. Follow backlinks, search down to a line and rename notes while keeping their links intact.</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DevModee/Aeros-Panel-Blood">AerosPanel Blood</a> · Linux</h3>
+<td width="55%" valign="top">
 <a href="https://github.com/DevModee/Aeros-Panel-Blood"><img width="100%" src="https://raw.githubusercontent.com/DevModee/Aeros-Panel-Blood/main/docs/operations.png" alt="AerosPanel Blood showing server operations" /></a>
+</td>
+<td width="45%" valign="top">
+<h3><a href="https://github.com/DevModee/Aeros-Panel-Blood">AerosPanel Blood</a> · Linux</h3>
 <p>Manage services, stream logs and roll back Git deployments from one Linux binary. Starts in read-only mode and runs on x64 and ARM64.</p>
 </td>
 </tr>
