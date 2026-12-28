@@ -4,115 +4,43 @@
   <img src="./assets/banner.svg" alt="Matías Sánchez González · Full-Stack & Systems Developer" width="100%" />
 </a>
 
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-matiasgs.com-0b0b0a?style=for-the-badge&logo=vercel&logoColor=f3f1ec)](https://www.matiasgs.com)
-[![Covalos](https://img.shields.io/badge/COVALOS-covalos.com-6366f1?style=for-the-badge&logo=rust&logoColor=white)](https://www.covalos.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matias-sanchez-gonzalez/)
-[![npm](https://img.shields.io/badge/NPM-mercadopago--mcp-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/mercadopago-mcp)
-[![PelleMarket](https://img.shields.io/badge/PELLEMARKET-LIVE%20WEB-10b981?style=for-the-badge&logo=googlechrome&logoColor=0b0b0a)](https://pellemarket.com)
-[![Google Play](https://img.shields.io/badge/GOOGLE%20PLAY-ANDROID-10b981?style=for-the-badge&logo=googleplay&logoColor=0b0b0a)](https://play.google.com/store/apps/details?id=dev.pellemarket.app)
-[![Aeros](https://img.shields.io/badge/AEROS-aerosdev.com-ff451a?style=for-the-badge&logo=firefoxbrowser&logoColor=f3f1ec)](https://aerosdev.com)
+[Portfolio](https://www.matiasgs.com) · [Aeros](https://aerosdev.com) · [LinkedIn](https://www.linkedin.com/in/matias-sanchez-gonzalez/) · [X](https://x.com/DevModee)
 
 </div>
 
-<br/>
+I'm **Matías**, a developer from Argentina. I built [PelleMarket](https://pellemarket.com) so people in Pellegrini can find local shops, browse their products and chat with sellers. I also build desktop apps and open-source tools at [Aeros](https://aerosdev.com).
 
-## About
+**Currently building · Mimitos**<br/>
+A web app for turning photos, mini-games and a personal letter into a gift you can send with one link.
 
-I'm **Matías**, a developer from **Argentina** focused on shipping production software across full-stack web & Android marketplaces, MCP servers on npm, lightweight Linux tooling, and native Windows desktop software in C# and Rust.
-
-- **Author of [MissedCase](https://github.com/DevModee/missedcase)**, an open source CLI for checking whether AI-generated tests catch the bugs they were written for.
-- **Creator of [PelleMarket](https://pellemarket.com):** local marketplace live on web (`v2.3`) and **[Google Play](https://play.google.com/store/apps/details?id=dev.pellemarket.app)**, presented to the Pellegrini Chamber of Commerce.
-- **Author of [mercadopago-mcp](https://github.com/DevModee/mercadopago-mcp):** read-only-by-default MCP server for Mercado Pago published on **[npm](https://www.npmjs.com/package/mercadopago-mcp)**, rated **A** on **[Glama](https://glama.ai/mcp/servers/DevModee/mercadopago-mcp)**, and verified on **HOL Guard** (`mcp.mercadopago-mcp`).
-- **Founder of [Aeros](https://aerosdev.com):** home to **[Covalos](https://www.covalos.com)** (`v0.8.15` public beta, native Rust IDE for Windows, macOS & Linux), **[Atom](https://aerosdev.com/atom)** (`v2.14.0` public beta), **[Aeros-Panel](https://github.com/DevModee/Aeros-Panel)** (`15.3-20.4 MB` idle cgroup RAM on Debian 13), and production Minecraft / Hytale plugins.
-
-<br/>
-
-## Featured Work
+## Built with Blood
 
 <table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>MissedCase <code>npm · v1.2.0</code></h3>
-      <p>Would your regression test have caught the original bug? MissedCase runs the same test on the Git revisions before and after a fix. It also introduces small changes in temporary copies of your JavaScript or TypeScript code and reports which ones your tests miss. Runs locally without an API key.</p>
-      <p><code>TypeScript</code> <code>Node.js</code> <code>Vitest</code> <code>fast-check</code></p>
-      <p>
-        <a href="https://github.com/DevModee/missedcase"><b>Repository ↗</b></a> ·
-        <a href="https://www.npmjs.com/package/missedcase"><b>npm ↗</b></a> ·
-        <a href="https://github.com/DevModee/missedcase#try-the-demo"><b>Try the demo ↗</b></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>PelleMarket <code>Live · v2.3</code></h3>
-      <p>Local marketplace platform for Pellegrini across web, Android (Google Play), and admin panel. Features local storefronts, Mercado Pago checkout, QR digital menus, built-in chat, FCM push notifications, and E2E Playwright tests.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Express</code> <code>Appwrite</code> <code>Capacitor</code></p>
-      <p>
-        <a href="https://pellemarket.com"><b>Live site ↗</b></a> ·
-        <a href="https://play.google.com/store/apps/details?id=dev.pellemarket.app"><b>Google Play ↗</b></a> ·
-        <a href="https://www.matiasgs.com/trabajo/pellemarket"><b>Case study ↗</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>mercadopago-mcp <code>npm · Glama A · HOL Guard</code></h3>
-      <p>Read-only-by-default MCP server for Mercado Pago in TypeScript. Inspect payments, merchant orders, preferences, and verify webhook signatures (<code>x-signature</code>) locally offline; writes gated behind <code>--allow-writes</code>.</p>
-      <p><code>TypeScript</code> <code>MCP SDK</code> <code>Zod</code> <code>Node.js</code></p>
-      <p>
-        <a href="https://github.com/DevModee/mercadopago-mcp"><b>Repository ↗</b></a> ·
-        <a href="https://www.npmjs.com/package/mercadopago-mcp"><b>npm ↗</b></a> ·
-        <a href="https://glama.ai/mcp/servers/DevModee/mercadopago-mcp"><b>Glama (A) ↗</b></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Atom <code>Public Beta · v2.14.0</code></h3>
-      <p>Reversible Windows 10/11 gaming performance engine. Measures real frametimes (1% / 0.1% lows) with PresentMon instead of applying blind tweaks, keeps only verified gains, never touches anti-cheat or kernel drivers, and rolls back every change on game exit.</p>
-      <p><code>C#</code> <code>.NET 10</code> <code>Avalonia</code> <code>PresentMon</code> <code>WiX</code></p>
-      <p>
-        <a href="https://aerosdev.com/atom"><b>Landing ↗</b></a> ·
-        <a href="https://github.com/DevModee/atom-releases"><b>Releases ↗</b></a> ·
-        <a href="https://github.com/DevModee/presentmon-frametimes"><b>Frametimes lib ↗</b></a> ·
-        <a href="https://www.matiasgs.com/trabajo/atom"><b>Case study ↗</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Covalos <code>Public Beta · v0.8.15</code></h3>
-      <p>Single-binary native IDE built in Rust without Electron or Chromium for Windows, macOS, and Linux. Features Luma's integrated top-bar Notch for multi-agent orchestration (Claude Code, Codex, Gemini), Guided Learning mode, unified <code>Ctrl+P</code> search, real PTY terminal, LSP diagnostics, and GLSL dither shaders.</p>
-      <p><code>Rust</code> <code>egui</code> <code>OpenGL</code> <code>LSP</code> <code>Multi-Agent</code></p>
-      <p>
-        <a href="https://www.covalos.com"><b>Website ↗</b></a> ·
-        <a href="https://github.com/DevModee/Covalos"><b>Repository ↗</b></a> ·
-        <a href="https://github.com/DevModee/Covalos/releases"><b>Releases ↗</b></a> ·
-        <a href="https://www.matiasgs.com/work/covalos"><b>Case study ↗</b></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Aeros-Panel <code>Open Source · 15.3-20.4 MB RAM</code></h3>
-      <p>Single-process self-hosted Linux server control panel without Docker, measured at 15.3-20.4 MB idle cgroup RAM (16.0 MB post-verification in <code>v2.3.0</code>) on an Intel Celeron N3060 / Debian 13. Includes live WebSocket deploy logs, one-click rollback, <code>CPUQuota=</code> limits, <code>scrypt</code> auth, <code>OnFailure=</code> alerts, and 1-command install.</p>
-      <p><code>TypeScript</code> <code>Express 5</code> <code>React 19</code> <code>SQLite</code> <code>systemd</code></p>
-      <p>
-        <a href="https://github.com/DevModee/Aeros-Panel"><b>Repository ↗</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Minecraft &amp; Hytale Ecosystem <code>Java 21 · Electron</code></h3>
-      <p><b>PulsePrison Core</b> and <b>AtomCombat</b> (Paper/Folia 1.20.4+ plugins), <b>Hytale-DiscordSync</b> (two-way Hytale &lt;-&gt; Discord bridge), and <b>Minecraft Server Panel</b> (multi-server desktop manager).</p>
-      <p><code>Java 21</code> <code>Paper</code> <code>Folia</code> <code>Electron</code> <code>TypeScript</code></p>
-      <p>
-        <a href="https://builtbybit.com/resources/pulseprison.93264/"><b>PulsePrison ↗</b></a> ·
-        <a href="https://github.com/DevModee/Hytale-DiscordSync"><b>DiscordSync ↗</b></a> ·
-        <a href="https://github.com/DevModee/minecraft-server-panel"><b>Server Panel ↗</b></a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DevModee/BloodVault">BloodVault</a> · Windows</h3>
+<a href="https://github.com/DevModee/BloodVault"><img width="100%" src="https://raw.githubusercontent.com/DevModee/BloodVault/main/docs/vault.png" alt="BloodVault with a local Markdown vault open" /></a>
+<p>Open a folder of Markdown notes, including an existing Obsidian vault. Follow backlinks, search down to a line and rename notes while keeping their links intact.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DevModee/Aeros-Panel-Blood">AerosPanel Blood</a> · Linux</h3>
+<a href="https://github.com/DevModee/Aeros-Panel-Blood"><img width="100%" src="https://raw.githubusercontent.com/DevModee/Aeros-Panel-Blood/main/docs/operations.png" alt="AerosPanel Blood showing server operations" /></a>
+<p>Manage services, stream logs and roll back Git deployments from one Linux binary. Starts in read-only mode and runs on x64 and ARM64.</p>
+</td>
+</tr>
 </table>
 
-<br/>
+## More projects
+
+| Project | What it does |
+| --- | --- |
+| [PelleMarket](https://pellemarket.com) · [Android](https://play.google.com/store/apps/details?id=dev.pellemarket.app) | Local storefronts, QR menus and Mercado Pago checkout for businesses in Pellegrini. |
+| [Covalos](https://github.com/DevModee/Covalos) · [Academy](https://learn.covalos.com) | A native IDE written in Rust for Windows, macOS and Linux, with interactive lessons at Covalos Academy. |
+| [MissedCase](https://github.com/DevModee/missedcase) · [npm](https://www.npmjs.com/package/missedcase) | Runs a regression test before and after a fix to see whether it catches the original bug. |
+| [mercadopago-mcp](https://github.com/DevModee/mercadopago-mcp) · [npm](https://www.npmjs.com/package/mercadopago-mcp) | Gives MCP clients access to Mercado Pago data. Read-only by default. |
+| [Atom](https://aerosdev.com/atom) | Measures frame times and lets players try and undo Windows settings for gaming. |
+| [AerosPanel](https://github.com/DevModee/Aeros-Panel) | The original Linux control panel for managing servers without Docker. |
+| [PulsePrison](https://builtbybit.com/resources/pulseprison.93264/) | A prison game mode for Minecraft servers running Paper or Folia. |
 
 ## Open Source Contributions
 
@@ -170,7 +98,8 @@ I'm **Matías**, a developer from **Argentina** focused on shipping production s
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=rust,cs,ts,js,java" alt="Languages" />
+<img src="https://img.shields.io/badge/Blood-b91c1c?style=for-the-badge" alt="Blood" />
+<img src="https://skillicons.dev/icons?i=rust,cs,ts,js,java" alt="Rust, C#, TypeScript, JavaScript and Java" />
 
 <br/><br/>
 
